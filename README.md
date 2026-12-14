@@ -1,4 +1,11 @@
-<p align="center"><picture><source media="(max-width: 720px)" srcset="previews/ui/grid-sm.jpg"><img src="previews/ui/grid.jpg" alt="NIST Privacy Framework 1.1 · Practitioner bundle · Ready, Set, Go" width="100%"></picture></p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 720px) and (prefers-reduced-motion: no-preference)" type="image/webp" srcset="previews/ui/the-climb-sm.webp">
+    <source media="(max-width: 720px)" srcset="previews/ui/the-climb-sm.jpg">
+    <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="previews/ui/the-climb.webp">
+    <img src="previews/ui/the-climb.jpg" alt="NIST Privacy Framework 1.1 · Practitioner bundle · Ready, Set, Go" width="100%">
+  </picture>
+</p>
 
 <p align="center">
   <strong>A practitioner’s bundle for implementing the NIST Privacy Framework 1.1.</strong><br>
