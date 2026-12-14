@@ -2,7 +2,12 @@
 
 # Downloads
 
-[Download the four-file practitioner kit](https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/NIST%20Privacy%20Framework%201.1%20-%20Practitioner%20Bundle.zip). The poster collection is available separately.
+<p align="center">
+  <a href="https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/NIST%20Privacy%20Framework%201.1%20-%20Practitioner%20Bundle.zip"><img src="../previews/ui/kit.png" alt="Download kit ZIP · 6.2 MB" width="242"></a>
+  <a href="https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/Off%20the%20Grid%20%E2%80%94%20NIST%20PF%201.1%20Inspired%20Poster%20Collection.pdf"><img src="../previews/ui/save-posters.png" alt="Download the separate poster collection, PDF, 47.3 MB" width="228"></a>
+</p>
+
+The kit includes the handbook and three workbooks. The poster collection downloads separately.
 
 | File | Download | Preview |
 |---|---|---|

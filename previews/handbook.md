@@ -1,6 +1,10 @@
 ![Implementation handbook](art/guide.jpg)
 
-[← Bundle](../README.md) &nbsp; / &nbsp; **[Download PDF · 6.4 MB](https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/01%20-%20NIST%20Privacy%20Framework%201.1%20-%20Implementation%20Handbook.pdf)** &nbsp; / &nbsp; [All outcomes](../outcomes/README.md)
+<p align="center">
+  <a href="../README.md"><img src="ui/home.png" alt="Bundle" width="108"></a>
+  <a href="https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/01%20-%20NIST%20Privacy%20Framework%201.1%20-%20Implementation%20Handbook.pdf"><img src="ui/save-guide.png" alt="Download PDF 6.4 MB" width="228"></a>
+  <a href="../outcomes/README.md"><img src="ui/index.png" alt="Field Guide" width="146"></a>
+</p>
 
 The handbook starts with privacy risk, explains the Core, Profiles and Tiers, then shows how to apply them to a service. Select a page to read it at full width.
 

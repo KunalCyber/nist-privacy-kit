@@ -2,7 +2,13 @@
 
 # Control-P
 
-20 outcomes &nbsp; · &nbsp; [Identify-P](id.md) &nbsp; · &nbsp; [Govern-P](gv.md) &nbsp; · &nbsp; [Control-P](ct.md) &nbsp; · &nbsp; [Communicate-P](cm.md) &nbsp; · &nbsp; [Protect-P](pr.md)
+<p align="center">
+  <a href="./id.md"><img src="../previews/ui/id.png" alt="Identify-P · 19 outcomes" width="142"></a>
+  <a href="./gv.md"><img src="../previews/ui/gv.png" alt="Govern-P · 32 outcomes" width="143"></a>
+  <a href="./ct.md"><img src="../previews/ui/ct.png" alt="Control-P · 20 outcomes" width="143"></a>
+  <a href="./cm.md"><img src="../previews/ui/cm.png" alt="Communicate-P · 10 outcomes" width="184"></a>
+  <a href="./pr.md"><img src="../previews/ui/pr.png" alt="Protect-P · 22 outcomes" width="145"></a>
+</p>
 
 Use the suggested steps and tests to plan a review of your service. Each reference below is a starting point. A source omitted from an entry has no selected link in the master matrix. Check the [mapping workbook](../previews/mapping.md) for the scope, grade and limits of each relationship before relying on it.
 

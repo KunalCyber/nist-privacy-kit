@@ -1,6 +1,10 @@
 ![Cubbon case study](art/cubbon.jpg)
 
-[← Bundle](../README.md) &nbsp; / &nbsp; **[Download Excel · 603 KB](https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/04%20-%20NIST%20Privacy%20Framework%201.1%20-%20Completed%20Implementation%20Example%20-%20Cubbon.xlsx)** &nbsp; / &nbsp; [All outcomes](../outcomes/README.md)
+<p align="center">
+  <a href="../README.md"><img src="ui/home.png" alt="Bundle" width="108"></a>
+  <a href="https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/04%20-%20NIST%20Privacy%20Framework%201.1%20-%20Completed%20Implementation%20Example%20-%20Cubbon.xlsx"><img src="ui/save-cubbon.png" alt="Download XLSX 603 KB" width="235"></a>
+  <a href="../outcomes/README.md"><img src="ui/index.png" alt="Field Guide" width="146"></a>
+</p>
 
 **What happens when a worker clocks out without a signal?** Cubbon, a fictional payroll provider in Bengaluru, only needs a site check for pay. Its mobile app retries a failed upload after the shift ends and sends coordinates to a diagnostic log.
 

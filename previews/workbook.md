@@ -1,6 +1,10 @@
 ![Implementation workbook](art/workbook.jpg)
 
-[← Bundle](../README.md) &nbsp; / &nbsp; **[Download Excel · 553 KB](https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/02%20-%20NIST%20Privacy%20Framework%201.1%20-%20Master%20Implementation%20Workbook.xlsx)** &nbsp; / &nbsp; [All outcomes](../outcomes/README.md)
+<p align="center">
+  <a href="../README.md"><img src="ui/home.png" alt="Bundle" width="108"></a>
+  <a href="https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/02%20-%20NIST%20Privacy%20Framework%201.1%20-%20Master%20Implementation%20Workbook.xlsx"><img src="ui/save-workbook.png" alt="Download XLSX 553 KB" width="235"></a>
+  <a href="../outcomes/README.md"><img src="ui/index.png" alt="Field Guide" width="146"></a>
+</p>
 
 Start with one service. Give the assessment a baseline code, a review date, a service name and a lead. Keep that code fixed while you work. If the boundary changes, archive the current assessment first.
 
@@ -29,7 +33,9 @@ Select a worksheet for a full-width preview. Longer sheets show their opening ro
 
 A policy can tell you what should happen. A dated observation tells you what happened in the system you reviewed. Record what the test covered and what it missed before drawing a conclusion.
 
-[Read the complete Field Guide](../outcomes/README.md) · [Compare a completed assessment](cubbon.md)
+<p align="center">
+  <a href="../outcomes/README.md"><img src="ui/all.png" alt="Browse all 103 outcomes" width="235"></a>
+</p>
 
 
 ---

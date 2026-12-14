@@ -2,7 +2,9 @@
 
 # Offline reader
 
-Download the repository with **Code → Download ZIP**, extract it and open `reader/index.html` in a current desktop browser. Keep `reader/` and `kit/` side by side. The smaller practitioner ZIP contains the four working files only.
+<a href="https://github.com/KunalCyber/nist-privacy-kit/archive/refs/heads/main.zip"><img src="../previews/ui/offline.png" alt="Download offline reader" width="227"></a>
+
+Extract the full project ZIP and open `reader/index.html` in a current desktop browser. Keep `reader/` and `kit/` side by side. The smaller practitioner ZIP contains the four working files only.
 
 The reader uses local HTML, CSS, JavaScript, fonts and previews. No installation or account is required. PDF links open the local file. The workbook preview is read-only. Open the workbook in Excel to use its validation, filters and formulas.
 

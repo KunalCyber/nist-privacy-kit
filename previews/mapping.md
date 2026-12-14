@@ -1,6 +1,10 @@
 ![Framework mapping](art/map.jpg)
 
-[← Bundle](../README.md) &nbsp; / &nbsp; **[Download Excel · 211 KB](https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/03%20-%20NIST%20Privacy%20Framework%201.1%20-%20Master%20Framework%20Mapping.xlsx)** &nbsp; / &nbsp; [All outcomes](../outcomes/README.md)
+<p align="center">
+  <a href="../README.md"><img src="ui/home.png" alt="Bundle" width="108"></a>
+  <a href="https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/03%20-%20NIST%20Privacy%20Framework%201.1%20-%20Master%20Framework%20Mapping.xlsx"><img src="ui/save-map.png" alt="Download XLSX 211 KB" width="235"></a>
+  <a href="../outcomes/README.md"><img src="ui/index.png" alt="Field Guide" width="146"></a>
+</p>
 
 Copy a PF identifier from the assessment into **Compare → C5**. Review the relevant references, the scope of each match and the remaining checks. Use **Framework Mapping** to work in the opposite direction from a control you already use.
 

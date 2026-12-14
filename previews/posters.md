@@ -1,6 +1,10 @@
 ![Off the Grid](art/posters.jpg)
 
-[← Bundle](../README.md) &nbsp; / &nbsp; **[Download PDF · 47.3 MB](https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/Off%20the%20Grid%20%E2%80%94%20NIST%20PF%201.1%20Inspired%20Poster%20Collection.pdf)** &nbsp; / &nbsp; [All outcomes](../outcomes/README.md)
+<p align="center">
+  <a href="../README.md"><img src="ui/home.png" alt="Bundle" width="108"></a>
+  <a href="https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/Off%20the%20Grid%20%E2%80%94%20NIST%20PF%201.1%20Inspired%20Poster%20Collection.pdf"><img src="ui/save-posters.png" alt="Download PDF 47.3 MB" width="228"></a>
+  <a href="../outcomes/README.md"><img src="ui/index.png" alt="Field Guide" width="146"></a>
+</p>
 
 A motorsport poster collection inspired by NIST PF 1.1. Select any print to see a larger preview. The full-resolution collection is a separate PDF.
 
