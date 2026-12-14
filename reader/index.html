@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NIST Privacy Framework 1.1 | Practitioner Bundle</title>
+<meta name="description" content="A complete practitioner’s bundle for implementing NIST PF 1.1, with detailed guidance, working templates, mappings and case study implementation example.">
+<meta name="theme-color" content="#0b0c0e">
+<meta property="og:title" content="NIST Privacy Framework 1.1 | Practitioner Bundle">
+<meta property="og:description" content="A complete practitioner’s bundle for implementing NIST PF 1.1, with detailed guidance, working templates, mappings and case study implementation example.">
+<meta name="twitter:description" content="A complete practitioner’s bundle for implementing NIST PF 1.1, with detailed guidance, working templates, mappings and case study implementation example.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/race.webp">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/race.webp">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="reader.css">
+<script src="manifest.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-tray" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.1"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.1"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.1"/><rect x="14" y="14" width="6.5" height="6.5" rx="1.1"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3.1"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="i-zoomout" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="i-zoomin" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol>
+<symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+<symbol id="i-reduce" viewBox="0 0 24 24"><path d="M10 4v6H4m16 0h-6V4m0 16v-6h6M4 14h6v6"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5zM14 3v6h5M8.5 13H15m-6.5 4H15"/></symbol>
+<symbol id="i-excel" viewBox="0 0 24 24"><path d="M4 3h16v18H4zM4 9h16m-16 6h16M10 9v12"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
+<symbol id="i-zip" viewBox="0 0 24 24"><path d="M4 4h16v4H4zM5 8v12h14V8M10 12h4"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M4 1.5h16A2.5 2.5 0 0 1 22.5 4v16a2.5 2.5 0 0 1-2.5 2.5H4A2.5 2.5 0 0 1 1.5 20V4A2.5 2.5 0 0 1 4 1.5ZM5 9v10h3V9Zm1.5-4.8A1.8 1.8 0 1 0 6.5 7.8a1.8 1.8 0 1 0 0-3.6ZM10 9v10h3v-5.2q0-2.3 1.8-2.3 1.7 0 1.7 2.3V19h3v-6q0-4.2-3.6-4.2-1.9 0-3 1.6V9Z"/></symbol>
+</svg>
+<a href="#resources" class="skip">Skip to resources</a>
+<header id="nav"><div class="wrap bar">
+<a class="brand" href="#overview" aria-label="Privacy Framework 1.1 home"><svg viewBox="0 0 56 32" aria-hidden="true"><path fill="currentColor" d="M0 30 15 2h5L5 30Zm9 0L24 2h9L18 30Zm13 0L37 2h18L40 30Z"/></svg><span>PF 1.1</span></a>
+<nav id="sections" aria-label="Main navigation"><a href="#overview" aria-current="location">Overview</a><a href="#resources">Resources</a><a href="#method">How to use</a><a href="#posters">Off the Grid</a></nav>
+<button type="button" class="button nav-dl outline" data-library><svg><use href="#i-tray"/></svg>Downloads</button>
+<button id="menu" type="button" class="icon" aria-controls="sections" aria-expanded="false" aria-label="Open navigation"><svg><use href="#i-menu"/></svg></button>
+</div></header>
+<main>
+<section id="overview" class="hero" aria-labelledby="heading">
+<div class="photo"><img src="assets/race.webp" alt="Black and papaya open-wheel race car carrying the NIST PF livery" fetchpriority="high" width="1923" height="818"></div>
+<div class="wrap intro">
+<div class="kicker"><span class="checkers" aria-hidden="true"></span>Practitioner bundle</div>
+<h1 id="heading"><span>NIST Privacy</span><span>Framework <em>1.1</em></span></h1>
+<p class="deck">A practitioner’s toolkit for implementing NIST PF 1.1, with detailed guidance, working templates and a completed implementation example.</p>
+<div class="actions">
+<a class="button primary" href="#resources"><svg><use href="#i-grid"/></svg>Explore resources</a>
+<a class="button outline" data-file="kit" aria-label="Download the practitioner kit, four files, ZIP, 6.2 MB"><svg><use href="#i-tray"/></svg>Download kit</a>
+</div>
+<div class="micro">Free access<span></span>No sign-up<span></span>4 files + 17 bonus posters</div>
+</div>
+</section>
+<section id="resources" class="wrap resources" aria-labelledby="resource-heading">
+<div class="section-bar"><h2 id="resource-heading">Inside the bundle</h2>
+<div class="filter" role="group" aria-label="Filter by file type"><button data-filter="all" aria-pressed="true">All <span>5</span></button><button data-filter="pdf" aria-pressed="false">PDF</button><button data-filter="xlsx" aria-pressed="false">Excel</button></div></div>
+<div id="cards" class="cards"></div>
+<div class="meta-line"><span><svg><use href="#i-zip"/></svg><span class="kit-description">The 6.2 MB kit includes the handbook and three macro-free Excel files. The poster collection downloads separately.</span></span><button data-library>File details</button></div>
+</section>
+<section id="method" class="method" aria-labelledby="how-title"><div class="wrap">
+<div class="section-bar"><h2 id="how-title">How to use the kit</h2>
+<p>Based on NIST’s <span>Ready, Set, Go</span> approach.</p></div>
+<div class="steps">
+<article><h3>Ready<span>.</span></h3><h4>Define the scope</h4><p>Choose one service. Record who it affects, what data it uses and what could go wrong for those people.</p><button class="text-action" data-open="workbook" data-start="2"><svg><use href="#i-excel"/></svg>Open Scope</button></article>
+<article><h3>Set<span>.</span></h3><h4>Compare the Profiles</h4><p>Use evidence to describe what happens today. Agree on your target outcomes and decide which gaps to tackle first.</p><button class="text-action" data-open="workbook" data-start="6"><svg><use href="#i-excel"/></svg>Open Profiles</button></article>
+<article><h3>Go<span>.</span></h3><h4>Verify the change</h4><p>Give each action an owner and a deadline. Retest the change and keep the action open if the evidence falls short.</p><button class="text-action" data-open="cubbon" data-start="8"><svg><use href="#i-excel"/></svg>See Cubbon’s roadmap</button></article>
+</div></div></section>
+<section id="posters" class="wrap posters" aria-labelledby="poster-title">
+<div class="poster-copy"><div class="kicker"><span class="checkers" aria-hidden="true"></span>Bonus collection</div><h2 id="poster-title">Off the Grid</h2>
+<p>A collection of 17 motorsport posters inspired by the NIST Privacy Framework 1.1.</p>
+<div class="actions"><button class="button primary" data-open="posters"><svg><use href="#i-eye"/></svg>View gallery</button><a class="button outline" data-file="posters"><svg><use href="#i-tray"/></svg>Download PDF</a></div>
+<div class="micro">17 posters<span></span>A3<span></span>47.3 MB</div></div>
+<div class="fan">
+<button data-open="posters" data-start="10" aria-label="Preview Double Exposure"><img loading="lazy" src="previews/posters/11-sm.webp" alt="Double Exposure"></button>
+<button data-open="posters" data-start="1" aria-label="Preview Five Lights"><img loading="lazy" src="previews/posters/2-sm.webp" alt="Five Lights"></button>
+<button data-open="posters" data-start="11" aria-label="Preview Totality"><img loading="lazy" src="previews/posters/12-sm.webp" alt="Totality"></button>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>Built by Kunal</strong><a class="linkedin" href="https://www.linkedin.com/in/kunal-rk" target="_blank" rel="noopener noreferrer" aria-label="Kunal on LinkedIn"><svg><use href="#i-linkedin"/></svg>LinkedIn</a></div>
+<p>A practitioner’s implementation toolkit grounded in the NIST Privacy Framework 1.1.</p>
+<a href="https://www.nist.gov/privacy-framework" target="_blank" rel="noopener noreferrer">Official NIST framework</a></div></footer>
+<dialog id="library" aria-labelledby="dl-title"><div class="modal-top"><h2 id="dl-title">Downloads</h2><button class="icon close" aria-label="Close downloads"><svg><use href="#i-close"/></svg></button></div>
+<div class="lib-scroll"><div id="list"></div><details><summary>Verify downloads with SHA-256</summary><p>Compare the checksum of your downloaded file with the value listed here. A match confirms you have an identical copy.</p><div id="hashes"></div><a class="text-action" href="../kit/SHA256SUMS.txt" download><svg><use href="#i-tray"/></svg>Save checksums</a></details></div></dialog>
+<dialog id="viewer" aria-labelledby="viewer-title">
+<div class="modal-top"><div class="view-head"><h2 id="viewer-title"></h2><span id="subtitle"></span><span id="sheet-hint">Read-only · Swipe across or tap Fit</span></div>
+<a class="button primary" id="view-download"><svg><use href="#i-tray"/></svg><span>Download</span></a>
+<button class="icon close" aria-label="Close preview"><svg><use href="#i-close"/></svg></button></div>
+<div class="tools">
+<div class="pager"><button class="icon" id="prev"><svg><use href="#i-prev"/></svg></button>
+<select id="jump" aria-label="Select page or worksheet"></select><span id="count" aria-live="polite"></span>
+<button class="icon" id="next"><svg><use href="#i-next"/></svg></button></div>
+<div class="search"><svg><use href="#i-search"/></svg><input type="search" id="search" placeholder="Find in sheet" aria-label="Find in sheet" maxlength="128" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next"><span id="matches" aria-live="polite"></span><button class="icon" id="find" aria-label="Next match" title="Next match (Enter)"><svg><use href="#i-next"/></svg></button></div>
+<div class="zoom"><button class="icon" id="minus" aria-label="Zoom out" title="Zoom out"><svg><use href="#i-zoomout"/></svg></button><button id="fit" aria-label="Reset zoom" title="Reset zoom">Fit</button><button class="icon" id="plus" aria-label="Zoom in" title="Zoom in"><svg><use href="#i-zoomin"/></svg></button><button id="full" class="icon" aria-label="Full screen" title="Full screen"><svg><use href="#i-expand"/></svg></button></div>
+</div>
+<div class="canvas"><div id="rail" aria-label="Page thumbnails"></div><div id="stage" tabindex="0" role="region" aria-label="Preview"><div id="world"></div></div></div>
+<div class="tabs" id="tabs" aria-label="Worksheets"></div>
+</dialog>
+<noscript>Enable JavaScript to browse previews, or <a href="../kit/NIST Privacy Framework 1.1 - Practitioner Bundle.zip" download>download the four-file kit</a>.</noscript>
+</body></html>
