@@ -6,13 +6,42 @@
   <a href="../outcomes/README.md"><img src="ui/index.png" alt="Field Guide" width="146"></a>
 </p>
 
-Start with one service. Give the assessment a baseline code, a review date, a service name and a lead. Keep that code fixed while you work. If the boundary changes, archive the current assessment first.
+The implementation workbook brings the decisions in a privacy assessment into one record. A reviewer should be able to establish which activity the team examined, what it found, how it reached that conclusion and who will act on it.
 
-[![Implementation workbook · Start Here](sheets/workbook-01.png)](sheets/workbook-01.png)
+Use one working copy for each assessment. The previews on this page are read-only. Download the Excel file to enter decisions in the pale gold cells and see the results update.
 
-## From scope to verification
+## Begin with one activity
 
-Select a worksheet for a full-width preview. Longer sheets show their opening rows. The Excel file includes the full register, filters and formulas.
+A review is easier to manage when the team can name the service, the people affected and the decision the work will support. The decision may concern a proposed use of data, an existing practice or the terms on which a supplier can continue to process information.
+
+1. In [Scope](sheets/workbook-03.png), enter the baseline code, review date, assessment name and accountable lead in **D7–D10**. Keep the code fixed for this assessment. Describe the boundary, including any exclusions.
+2. In [Inventory](sheets/workbook-04.png), trace one use of data with the person who operates the service. Include recipients, copies and disposal. If you maintain an inventory elsewhere, cite the record in column L and select **Reference** in column M.
+3. In [Assessment](sheets/workbook-05.png), select a question. The **Field Guide** explains the outcome and suggests evidence and a test. Decide how much of the outcome applies before you judge the result.
+
+[![Start Here shows the active assessment, findings and next unfinished task](sheets/workbook-01.png)](sheets/workbook-01.png)
+
+**Start Here** shows the next unfinished task. Return to it when you resume work. Clear any filters before following a link to a specific record.
+
+## Make a finding the evidence can support
+
+Coverage and performance answer different questions. **Part** limits the assessment to a stated portion of an outcome. **Partial** means the practice falls short within the portion examined. If the observation cannot settle the question, use **Unknown** and record what would resolve it.
+
+In [Evidence](sheets/workbook-06.png), enter the outcome ID, source, date, reviewer and observation. Record the judgment in column H and the finding tested in column K. A failed test can **support** a finding of **Partial** or **No**. A contradictory observation needs review before the team can rely on the comparison.
+
+Keep the source in its controlled location. A dated reference and a description of what the reviewer saw will often be enough for the assessment record.
+
+## Decide what to change
+
+Describe the intended result in **Assessment** and state how the team will recognize success. [Profiles](sheets/workbook-07.png) compares the current and intended results. If the scopes differ, reconcile them before treating the difference as a gap.
+
+For each material risk, describe the consequence for a person in [Risks](sheets/workbook-08.png). Record the response, then assign any work in [Roadmap](sheets/workbook-09.png). Agree on the test before the change is made. A passing retest can close an action. Reassess the wider outcome separately if other activities or groups remain exposed.
+
+Finish the review by recording the decision, owner and next review date in [Review](sheets/workbook-10.png). Save a dated copy before advancing the review date.
+
+<details>
+<summary><strong>Browse all 12 worksheets</strong></summary>
+
+Select a sheet to see its opening rows. The downloaded workbook contains the full records, formulas and filters.
 
 | Worksheet | What to look for |
 |---|---|
@@ -29,14 +58,13 @@ Select a worksheet for a full-width preview. Longer sheets show their opening ro
 | [Tiers](sheets/workbook-11.png) | Describe how the organization manages risk across four dimensions. |
 | [Field Guide](sheets/workbook-12.png) | Find a practical step, evidence source and test for each outcome. |
 
-## What counts as evidence?
-
-A policy can tell you what should happen. A dated observation tells you what happened in the system you reviewed. Record what the test covered and what it missed before drawing a conclusion.
+</details>
 
 <p align="center">
   <a href="../outcomes/README.md"><img src="ui/all.png" alt="Browse all 103 outcomes" width="235"></a>
 </p>
 
+See how Cubbon recorded a [limited observation and a failed retest](cubbon.md) for the same outcome.
 
 ---
 

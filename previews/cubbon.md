@@ -6,17 +6,48 @@
   <a href="../outcomes/README.md"><img src="ui/index.png" alt="Field Guide" width="146"></a>
 </p>
 
-**What happens when a worker clocks out without a signal?** Cubbon, a fictional payroll provider in Bengaluru, only needs a site check for pay. Its mobile app retries a failed upload after the shift ends and sends coordinates to a diagnostic log.
+The completed example shows what an implementation record looks like at a point when management has to make a decision. It uses the same worksheets as the [blank implementation workbook](workbook.md). All people, records and events in the case are fictional.
 
-The payroll record looks clean. The retry log tells a different story.
+Cubbon Technologies provides payroll and attendance services. Its customers need to pay staff for time worked. For a mobile check-in, payroll needs the time and confirmation that the employee was on site. The employee’s precise location can reveal considerably more, particularly after a shift ends.
 
-[![Cubbon case study · Review](sheets/cubbon-10.png)](sheets/cubbon-10.png)
+## What the team needed to decide
 
-## Follow the decision
+Could Cubbon continue using mobile check-in where a phone regularly lost its signal? A successful online check could establish what reached payroll while the phone was connected. It left open what happened when the phone stored an event and sent it later.
 
-At the 30 June 2027 review, Cubbon had assessed 99 outcomes, left three pending and excluded one. Management kept manual check-in available, asked for a repeat test and held the EU launches and live scoring. The completed example preserves open work so you can see why the team stopped short of sign-off.
+In the downloaded workbook, begin with **How to Use**. Follow the record IDs below across the sheets. In the previews, long registers show their opening rows.
 
-Select a worksheet for a full-width preview. Longer sheets show their opening rows. The Excel file includes the full register, filters and formulas.
+### 1. Trace the data
+
+In [Inventory](sheets/cubbon-04.png), follow the check-in from **I003** to the offline retry in **I004**. Compare both with **I025**, the result supplied to payroll. The diagnostic service and the pay engine receive data for different purposes. Each needs to be examined separately.
+
+### 2. Read the evidence in order
+
+| Evidence | Observation | What the reviewer could conclude |
+| --- | --- | --- |
+| **E001** · 11 March | An earlier build recorded six locations after clock-out. | The record documents the original problem. Cubbon retired it when the build changed. |
+| **E002** · 16 June | All 30 online check-ins sent only the site result. | The test covered connected use. It did not exercise a delayed transfer. |
+| **E003** · 25 June | Two retries exposed coordinates after the shift ended. | The current build still disclosed location under the condition that prompted the review. |
+
+### 3. Compare the findings
+
+In **Assessment**, [CT.DP-P5](../outcomes/ct.md#ctdp-p5) was **Met** for the payroll input. [CT.DP-P1](../outcomes/ct.md#ctdp-p1) was **Partial** across the wider location flow. Both findings could stand because the first covered a narrower claim.
+
+**R001** explains the consequence. Someone with access to the retry data could infer where a worker went after a shift, including visits to a home or another regular destination.
+
+### 4. Follow the decision
+
+The test for **A001** required 30 offline checks to produce no logged coordinates and both late captures to trigger alerts before dispatch. The test found two raw locations and missed both alerts. Cubbon reopened the action, withdrew the build and retained signed time sheets where coverage was unreliable.
+
+[![Management review dated 30 June 2027 with open actions and the decision on payroll and scoring](sheets/cubbon-10.png)](sheets/cubbon-10.png)
+
+At the **30 June 2027** review, 99 outcomes had been assessed, three remained pending and one was excluded. Management called for a repeat test by 7 July. It also deferred two EU launches pending partner checks and kept employee scoring offline.
+
+Contrast **A001** with **A002**, a payroll correction that passed independent verification. The comparison shows what evidence allowed the reviewer to close one action and why the other remained open.
+
+<details>
+<summary><strong>Browse all 12 worksheets and the records to follow</strong></summary>
+
+Select a sheet to see its opening rows. The downloaded workbook contains the full records, formulas and filters.
 
 | Worksheet | What to look for |
 |---|---|
@@ -33,10 +64,11 @@ Select a worksheet for a full-width preview. Longer sheets show their opening ro
 | [Tiers](sheets/cubbon-11.png) | See which management practices need to change. |
 | [Field Guide](sheets/cubbon-12.png) | Look up implementation steps for the selected outcomes. |
 
-## Reuse the method
+</details>
 
-[Review CT.DP-P1](../outcomes/ct.md#ctdp-p1) and [CT.DP-P5](../outcomes/ct.md#ctdp-p5) together. Then start a fresh assessment in the [blank workbook](workbook.md). Keep the fictional records separate from your evidence.
+## Apply the method to your service
 
+Start a fresh copy of the [blank workbook](workbook.md). Choose one result you believe the service achieves. Identify the operating condition most likely to change that result and include it in the test. Keep the evidence and decisions from your own assessment separate from the fictional records.
 
 ---
 

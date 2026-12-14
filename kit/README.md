@@ -7,7 +7,9 @@
   <a href="https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/Off%20the%20Grid%20%E2%80%94%20NIST%20PF%201.1%20Inspired%20Poster%20Collection.pdf"><img src="../previews/ui/save-posters.png" alt="Download the separate poster collection, PDF, 47.3 MB" width="228"></a>
 </p>
 
-The kit includes the handbook and three workbooks. The poster collection downloads separately.
+Choose the **kit ZIP** for the handbook and three Excel workbooks. Extract the ZIP before you begin. Keep the blank implementation workbook as a master and save a working copy for each assessment. The Cubbon file contains fictional records and serves as a reference.
+
+The **47.3 MB PDF** is the bonus poster collection. For the interactive reader and all five files together, use the [full project download](../reader/README.md).
 
 | File | Download | Preview |
 |---|---|---|

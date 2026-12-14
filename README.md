@@ -1,8 +1,8 @@
 <p align="center"><picture><source media="(max-width: 720px)" srcset="previews/ui/grid-sm.jpg"><img src="previews/ui/grid.jpg" alt="NIST Privacy Framework 1.1 · Practitioner bundle · Ready, Set, Go" width="100%"></picture></p>
 
 <p align="center">
-  <strong>A handbook and three Excel workbooks for implementing NIST PF 1.1.</strong><br>
-  Trace how a service uses data, decide what needs to change and verify the result.
+  <strong>A practitioner’s bundle for implementing the NIST Privacy Framework 1.1.</strong><br>
+  A handbook, three Excel workbooks and a searchable guide to all 103 Core outcomes.
 </p>
 
 <p align="center">
@@ -11,9 +11,17 @@
   <a href="outcomes/README.md"><img src="previews/ui/index.png" alt="Field Guide" width="146"></a>
 </p>
 
+## <img src="previews/ui/mark.svg" width="22" alt=""> What the framework helps you decide
+
+Privacy risk arises when the way an organization processes data could cause problems for people. An inaccurate attendance record can affect someone’s pay. A log kept to diagnose a software fault can reveal where an employee went after work. Both problems can arise even when access to the records is restricted to authorized staff.
+
+The [NIST Privacy Framework 1.1](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf) gives organizations a voluntary approach to managing these risks. It helps them decide which problems warrant attention, what results they want to achieve and how to assess progress.
+
+This bundle is for privacy practitioners and the teams that design, operate and review a service. **The implementation workbook is the central record of the assessment.** It connects each finding to the evidence behind it, the intended result and the test the team will use to decide whether a change worked.
+
 ## <img src="previews/ui/mark.svg" width="22" alt=""> Inside the kit
 
-Select a cover to preview the file. The ZIP includes all four.
+The ZIP contains four files. Select a cover to preview a file or use the button beneath it to download the original.
 
 <p align="center">
   <a href="previews/handbook.md"><picture><source media="(max-width: 720px)" srcset="previews/ui/card-guide-sm.jpg"><img src="previews/ui/card-guide.jpg" alt="Preview Implementation handbook. 58 pages on the Core, Profiles, Tiers and implementation." width="49%"></picture></a>
@@ -22,6 +30,8 @@ Select a cover to preview the file. The ZIP includes all four.
   <a href="https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/02%20-%20NIST%20Privacy%20Framework%201.1%20-%20Master%20Implementation%20Workbook.xlsx"><picture><source media="(max-width: 720px)" srcset="previews/ui/get-workbook-sm.png"><img src="previews/ui/get-workbook.png" alt="Download Implementation workbook, XLSX, 553 KB" width="49%"></picture></a>
 </p>
 
+The **handbook** explains the framework and the judgments involved in applying it. Use the **workbook** alongside it to record the scope of your assessment, compare current and intended outcomes, and assign responsibility for the work.
+
 <p align="center">
   <a href="previews/mapping.md"><picture><source media="(max-width: 720px)" srcset="previews/ui/card-map-sm.jpg"><img src="previews/ui/card-map.jpg" alt="Preview Framework mapping. Compare 103 outcomes with seven frameworks, standards and laws." width="49%"></picture></a>
   <a href="previews/cubbon.md"><picture><source media="(max-width: 720px)" srcset="previews/ui/card-cubbon-sm.jpg"><img src="previews/ui/card-cubbon.jpg" alt="Preview Cubbon case study. See how a fictional payroll provider investigated after-hours location tracking." width="49%"></picture></a><br>
@@ -29,26 +39,48 @@ Select a cover to preview the file. The ZIP includes all four.
   <a href="https://github.com/KunalCyber/nist-privacy-kit/raw/refs/heads/main/kit/04%20-%20NIST%20Privacy%20Framework%201.1%20-%20Completed%20Implementation%20Example%20-%20Cubbon.xlsx"><picture><source media="(max-width: 720px)" srcset="previews/ui/get-cubbon-sm.png"><img src="previews/ui/get-cubbon.png" alt="Download Cubbon case study, XLSX, 603 KB" width="49%"></picture></a>
 </p>
 
-## <img src="previews/ui/mark.svg" width="22" alt=""> Ready, Set, Go
+The **mapping** helps you decide whether an existing control or assessment can support a finding. The **Cubbon case study** shows how a fictional payroll provider reached a decision when two tests of the same service produced different results.
 
-Start with a copy of the [implementation workbook](previews/workbook.md) for one service.
+## <img src="previews/ui/mark.svg" width="22" alt=""> How the framework fits together
 
-1. **Ready · Define the scope.** Name the service, its owner and the decision you need to make. [Trace the data flow](previews/sheets/workbook-04.png) to identify who could be affected.
-2. **Set · Compare Profiles.** Record what the evidence shows and what you want to achieve. [Compare the Profiles](previews/sheets/workbook-07.png) to separate confirmed gaps from unanswered questions.
-3. **Go · Test the change.** Give each action an owner, a deadline and a test. Record the result in the [roadmap](previews/sheets/workbook-09.png) before you close the action.
+**The Core** organizes privacy work into five broad Functions. Within each Function, Categories group related activities. A Subcategory describes a specific outcome the team can examine. The organization selects the outcomes relevant to its risks and decides how to achieve them.
+
+**Organizational Profiles** bring the relevant outcomes together for a defined scope. A Current Profile describes what the organization achieves today. A Target Profile describes what it intends to achieve. A useful comparison covers the same people, systems and activities on both sides.
+
+**Tiers** describe how the organization manages privacy risk. A team may be able to demonstrate a result today. The Tier discussion asks whether its processes, resources and relationships can sustain that result as conditions change.
+
+## <img src="previews/ui/mark.svg" width="22" alt=""> Using the bundle
+
+NIST’s [Ready, Set, Go approach](https://www.nist.gov/privacy-framework/using-privacy-framework-11) provides a way to organize the work. For a first assessment, choose one service and a decision its owner needs to make.
+
+### Ready · Understand the activity and the risk
+
+Open a copy of the [implementation workbook](previews/workbook.md). In [Scope](previews/sheets/workbook-03.png), identify the decision, the people affected and the limits of the review. Trace one activity from collection through use, sharing and disposal. Establish who can use the information, which obligations apply and how the activity could affect people.
+
+### Set · Compare the evidence with the intended result
+
+Select outcomes that address the risk. Record what the team observed, where the observation applies and what would count as success. Compare the [Current and Target Profiles](previews/sheets/workbook-07.png) before deciding what to do.
+
+A failed test can establish a gap. A test that omitted the activity in question leaves the result uncertain. The first finding may call for a change to the service. The second calls for a more focused test. When deciding which gaps to address first, consider both the likelihood of each problem and the severity of its consequences.
+
+### Go · Carry out the change and test it
+
+Agree on an owner, a due date and a test for each action in the [roadmap](previews/sheets/workbook-09.png). Once the change is in place, repeat the conditions that exposed the problem. Record what happened and reconsider the risk to people.
+
+**A completed review gives the service owner a basis for a decision.** The [review record](previews/sheets/workbook-10.png) should explain what can continue, which problems remain, who is responsible for the next action and when the decision will be revisited.
 
 <details>
-<summary><strong>Inside the Cubbon case study</strong> · Why did an after-hours location check fail?</summary>
+<summary><strong>How this worked at Cubbon</strong> · What did the first test miss?</summary>
 
-Cubbon, a fictional payroll provider, only needed to know whether an employee was on site. After a phone lost its signal, a retry sent the employee’s coordinates to a diagnostic log. A review of payroll records alone would have missed it.
+In 30 online check-ins, the phone sent a site result in place of precise coordinates. When the team tested what happened after a phone reconnected, two retries sent coordinates to a diagnostic log after the shift ended. A supervisor with access to those records could have inferred where a worker went after leaving work.
 
-Compare [the full location flow](outcomes/ct.md#ctdp-p1) with [the value payroll needs](outcomes/ct.md#ctdp-p5). Then [trace the failed test](previews/cubbon.md) and [read management’s decision](previews/sheets/cubbon-10.png).
+Cubbon withdrew the affected build and kept manual check-in available. The [completed assessment](previews/cubbon.md) shows why the payroll finding stood while the wider location risk remained open.
 
 </details>
 
 ## <img src="previews/ui/mark.svg" width="22" alt=""> Field Guide
 
-[Browse all 103 outcomes](outcomes/README.md) or choose a Function. Each entry includes the Core wording, suggested steps, evidence to request, a verification test and links to related requirements.
+[Find a question or identifier](outcomes/README.md) across all 103 outcomes, or choose a Function below. Each entry pairs the Core wording with a suggested lead, implementation steps, evidence and a way to test the result.
 
 <p align="center">
   <a href="outcomes/id.md"><img src="previews/ui/id.png" alt="Identify-P · 19 outcomes" width="132"></a>
@@ -58,10 +90,12 @@ Compare [the full location flow](outcomes/ct.md#ctdp-p1) with [the value payroll
   <a href="outcomes/pr.md"><img src="previews/ui/pr.png" alt="Protect-P · 22 outcomes" width="132"></a>
 </p>
 
+The same identifier connects the guide, the assessment and the mapping. For example, [CT.DP-P5](outcomes/ct.md#ctdp-p5) asks when a recipient can use a derived answer in place of the underlying data. The [mapping workbook](previews/mapping.md) shows which other requirements address that practice and what remains to be checked.
+
 <details>
 <summary><strong>Which frameworks, standards and laws are mapped?</strong></summary>
 
-The [master matrix](previews/sheets/map-03.png) covers NIST CSF 2.0, NIST SP 800-53 Rev. 5, ISO/IEC 27001, ISO/IEC 27701, NIST AI RMF 1.0, the EU GDPR and India’s DPDP Act and Rules. The [mapping workbook](previews/mapping.md) records the limits of each match and flags outcomes with no selected link.
+The [master matrix](previews/sheets/map-03.png) covers NIST CSF 2.0, NIST SP 800-53 Rev. 5, ISO/IEC 27001, ISO/IEC 27701, NIST AI RMF 1.0, the EU GDPR and India’s DPDP Act and Rules. Each comparison identifies the limits of the relationship. A dash means the authors selected no link for that pair.
 
 [EU GDPR worksheet](previews/sheets/map-05.png) · [India DPDP worksheet](previews/sheets/map-06.png) · [Sources and method](previews/sheets/map-08.png)
 
@@ -78,7 +112,9 @@ The [master matrix](previews/sheets/map-03.png) covers NIST CSF 2.0, NIST SP 800
 
 ## <img src="previews/ui/mark.svg" width="22" alt=""> Work offline
 
-The [full project ZIP](https://github.com/KunalCyber/nist-privacy-kit/archive/refs/heads/main.zip) includes the interactive reader, all five files and the source. Extract the folder and open <code>reader/index.html</code> in your browser. You can browse all 58 handbook pages, 32 worksheets and 17 posters offline. Open the workbooks in Excel to enter data.
+The **6.2 MB kit** contains the handbook and the three workbooks. The bonus poster collection is a separate download.
+
+For the interactive reader, download the [full project ZIP](https://github.com/KunalCyber/nist-privacy-kit/archive/refs/heads/main.zip). Extract the folder and open <code>reader/index.html</code> in a browser. You can read all 58 handbook pages, browse 32 worksheets and view all 17 posters offline. Open the original files in Excel to record your assessment.
 
 [Reader instructions](reader/README.md) &nbsp; · &nbsp; [Verify downloads](kit/SHA256SUMS.txt) &nbsp; · &nbsp; [Official NIST framework](https://www.nist.gov/privacy-framework)
 

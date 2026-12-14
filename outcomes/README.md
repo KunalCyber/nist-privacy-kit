@@ -4,7 +4,9 @@
 
 # Field Guide to the 103 outcomes
 
-Start with a question or search this page for a PF identifier. Each entry opens the Core outcome, suggested implementation steps, a lead, evidence, a verification test and selected references from the mapping workbook.
+A Core outcome describes a result. The question beside it gives a reviewer a way to examine that result in a particular service. Use this guide to decide what to ask, who can explain the practice and what evidence would help you assess it.
+
+Choose a Function below, or use **Find** in your browser to search this page for an identifier or a word from the activity you are reviewing. Select the identifier in the table to open the full entry.
 
 <p align="center">
   <a href="./id.md"><img src="../previews/ui/id.png" alt="Identify-P · 19 outcomes" width="132"></a>
@@ -14,7 +16,11 @@ Start with a question or search this page for a PF identifier. Each entry opens 
   <a href="./pr.md"><img src="../previews/ui/pr.png" alt="Protect-P · 22 outcomes" width="132"></a>
 </p>
 
-The **Core outcome** comes from [NIST CSWP 40](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf). The questions, implementation guidance and links to other sources are editorial. Use [Sources & Method](../previews/sheets/map-08.png) to interpret scope and match grades. The Excel mapping includes the detailed reasoning and separate legal checks.
+### How to use an entry
+
+Read the outcome first. Decide which people and activities your finding will cover. Adapt the suggested test to those conditions and record what you observed in the [Evidence log](../previews/sheets/workbook-06.png). Expand **Selected references** if you want to check work carried out under another framework.
+
+The Core wording comes from [NIST CSWP 40](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf). The questions, suggested leads, evidence, tests and mappings are practitioner guidance. [Sources & Method](../previews/sheets/map-08.png) explains the match grades and their limits.
 
 ## Identify-P
 

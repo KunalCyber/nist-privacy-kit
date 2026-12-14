@@ -6,7 +6,13 @@
   <a href="../outcomes/README.md"><img src="ui/index.png" alt="Field Guide" width="146"></a>
 </p>
 
-A motorsport poster collection inspired by NIST PF 1.1. Select any print to see a larger preview. The full-resolution collection is a separate PDF.
+**Off the Grid** is a collection of 17 motorsport posters inspired by NIST PF 1.1. The collection is a visual companion to the practitioner bundle. The handbook and workbooks contain the implementation guidance.
+
+## Browse the collection
+
+Select a poster to open a larger preview. For the full-resolution artwork, use **Download PDF** above. The 47.3 MB collection is separate from the four-file kit.
+
+Each poster occupies one page. The numbers below match the PDF page numbers, so you can go directly to a design or select a single page when printing.
 
 <table>
 <tr><td valign="top" width="33%"><a href="../reader/previews/posters/1.webp"><img src="../reader/previews/posters/1-sm.webp" alt="Poster 1 · Midnight Grid" width="240"></a><br><b>01</b> &nbsp; Midnight Grid</td><td valign="top" width="33%"><a href="../reader/previews/posters/2.webp"><img src="../reader/previews/posters/2-sm.webp" alt="Poster 2 · Five Lights" width="240"></a><br><b>02</b> &nbsp; Five Lights</td><td valign="top" width="33%"><a href="../reader/previews/posters/3.webp"><img src="../reader/previews/posters/3-sm.webp" alt="Poster 3 · Racing Green" width="240"></a><br><b>03</b> &nbsp; Racing Green</td></tr>

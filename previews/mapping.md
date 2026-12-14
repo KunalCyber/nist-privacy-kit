@@ -6,13 +6,39 @@
   <a href="../outcomes/README.md"><img src="ui/index.png" alt="Field Guide" width="146"></a>
 </p>
 
-Copy a PF identifier from the assessment into **Compare → C5**. Review the relevant references, the scope of each match and the remaining checks. Use **Framework Mapping** to work in the opposite direction from a control you already use.
+Organizations often have evidence from earlier security reviews, privacy assessments or regulatory work. A crosswalk helps a reviewer decide which of those records may answer a question in the Privacy Framework and where the team needs to look further.
 
-[![Framework mapping · Compare](sheets/map-02.png)](sheets/map-02.png)
+This workbook compares the **103 active PF 1.1 outcomes** with seven frameworks, standards and laws. It records the practice each pair shares, the limits of the relationship and what a reviewer still needs to verify. The comparisons reflect the authors’ judgment. They do not establish legal compliance or certification.
 
-## Explore the workbook
+## Start with the question you have
 
-Select a worksheet for a full-width preview. Longer sheets show their opening rows. The Excel file includes the full register, filters and formulas.
+**If you have a PF outcome**, copy its identifier from the [assessment](workbook.md) or [Field Guide](../outcomes/README.md). Open the Excel file and select the identifier in **Compare, cell C5**. Read the scope and verification question alongside the reference. The [master matrix](sheets/map-03.png) gives a wider view across all seven sources.
+
+**If you have a control or legal provision**, filter [Framework Mapping](sheets/map-04.png) by source and reference. For a legal provision, use the [EU GDPR](sheets/map-05.png) or [India DPDP](sheets/map-06.png) sheet to check the responsible party, the conditions that matter and any separate legal question. The India sheet also identifies commencement phases.
+
+[![Compare shows the selected outcome, evidence to request, test and related references](sheets/map-02.png)](sheets/map-02.png)
+
+## How much of the evidence can you reuse?
+
+| Match | How to interpret it |
+| --- | --- |
+| **Close** | The main practice aligns. Confirm the people, roles, systems and period covered by the evidence. |
+| **Partial** | Only part of the practice overlaps. Identify the remaining question and obtain evidence for it. |
+| **Supports** | A record can inform the review. Further work is needed to demonstrate the outcome. |
+| **No link** | The comparison found no sufficiently clear relationship. The matrix shows a dash. Consider applicability independently. |
+
+The **CSF flag** in the matrix identifies wording that NIST marks as identical or adapted. The match grades above express a separate assessment of how two practices relate. The legal sheets also use **Beyond PF** for checks that need consideration in their own right.
+
+### Following one reference
+
+[CT.DP-P5](../outcomes/ct.md#ctdp-p5) concerns the use of a derived answer in place of an underlying value. In [Cubbon’s assessment](cubbon.md), the pay engine needed to know whether a worker was on site. A sample of payroll inputs could establish that payroll received the site result and time. It could tell the reviewer very little about what the phone retained or sent elsewhere.
+
+The workbook links this outcome to **ISO/IEC 27701, A.1.4.5** with a **Supports** grade. Before relying on the same record, check whether the recipient could also obtain the original coordinates through another route. Record the result and its limits in the implementation workbook.
+
+<details>
+<summary><strong>Browse all eight worksheets</strong></summary>
+
+Select a sheet to see its opening rows. The downloaded workbook contains the full records, formulas and filters.
 
 | Worksheet | What to look for |
 |---|---|
@@ -25,9 +51,12 @@ Select a worksheet for a full-width preview. Longer sheets show their opening ro
 | [PF Migration](sheets/map-07.png) | Trace a PF 1.0 finding to its PF 1.1 destinations before reusing evidence. |
 | [Sources & Method](sheets/map-08.png) | Check source editions, assumptions and publication links. |
 
-## How much overlaps?
+</details>
 
-The counts below describe the editorial mapping. A single outcome may link to several provisions. A match alone cannot establish compliance.
+<details>
+<summary><strong>Compare coverage across the seven sources</strong></summary>
+
+An outcome can have several references in the same source. The first two numeric columns count outcomes. The last counts individual references. Separate legal checks marked **Beyond PF** are excluded.
 
 | Source | Outcomes linked | No link | References |
 |---|---|---|---|
@@ -39,8 +68,9 @@ The counts below describe the editorial mapping. A single outcome may link to se
 | EU GDPR | 83 | 20 | 215 |
 | India DPDP | 75 | 28 | 151 |
 
-**Close** indicates a shared central practice. **Partial** covers only part of the outcome. **Supports** identifies useful supporting work. Review **Beyond PF** on the legal sheets for separate obligations. NIST’s CSF wording flags are distinct from these editorial judgments.
+</details>
 
+If you are updating a PF 1.0 assessment, begin with [PF Migration](sheets/map-07.png). Check the new wording and scope before carrying a finding forward. [Sources & Method](sheets/map-08.png) identifies the editions and assumptions used in the comparisons.
 
 ---
 

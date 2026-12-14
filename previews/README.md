@@ -1,25 +1,39 @@
 [← Practitioner bundle](../README.md)
 
-# File previews
+# Choose a starting point
 
-Open a file below to browse its pages or worksheets. You can download each original from its preview.
+The four implementation files support different parts of the same review. Select a title or cover to read the guidance, preview the material and download the original. The poster collection is a separate PDF.
 
 [![Implementation handbook](art/guide.jpg)](handbook.md)
 
-**[Implementation handbook →](handbook.md)** &nbsp; Start with the Core, Profiles and Tiers, then follow the implementation process. Browse all 58 pages.
+**[Understand the framework](handbook.md)**
+
+Begin here if you are new to privacy risk management. The handbook explains how a data practice can affect people, how to select outcomes and how to judge the strength of a finding. Read the full PDF or expand Chapter 6 for the implementation process.
 
 [![Implementation workbook](art/workbook.jpg)](workbook.md)
 
-**[Implementation workbook →](workbook.md)** &nbsp; Define the assessment, record evidence and build a roadmap. Preview all 12 worksheets.
+**[Assess a service](workbook.md)**
+
+Use the blank workbook when you have a decision to make about a service. Begin with one activity and one outcome. As you extend the review, the workbook brings your findings, evidence, priorities and actions together for management review.
 
 [![Framework mapping](art/map.jpg)](mapping.md)
 
-**[Framework mapping →](mapping.md)** &nbsp; Check the scope of each link across seven sources. Explore all eight worksheets, including the EU GDPR and India DPDP.
+**[Review work you have already done](mapping.md)**
+
+Start with the identifier of an outcome or a reference from an existing assessment. The mapping explains where practices overlap, when evidence may be useful and what still needs to be checked.
 
 [![Cubbon case study](art/cubbon.jpg)](cubbon.md)
 
-**[Cubbon case study →](cubbon.md)** &nbsp; Follow the failed test and the management decision in the 12 completed worksheets of a fictional payroll provider.
+**[Follow a completed assessment](cubbon.md)**
+
+Read the case alongside the blank workbook. Follow a check-in through a payroll service and its diagnostic logs to see how the scope of a test affects the conclusion a reviewer can reach.
 
 [![Off the Grid](art/posters.jpg)](posters.md)
 
-**[Off the Grid →](posters.md)** &nbsp; Browse 17 motorsport prints inspired by NIST PF 1.1. The collection downloads separately.
+**[Browse Off the Grid](posters.md)**
+
+The bonus collection contains 17 motorsport prints inspired by the framework. Select a print to preview it, or download the full collection as a separate PDF.
+
+---
+
+[Field Guide to the 103 outcomes](../outcomes/README.md) · [Individual downloads](../kit/README.md) · [Offline reader](../reader/README.md)
