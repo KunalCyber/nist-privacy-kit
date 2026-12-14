@@ -7,11 +7,11 @@
 Start with a question or search this page for a PF identifier. Each entry opens the Core outcome, suggested implementation steps, a lead, evidence, a verification test and selected references from the mapping workbook.
 
 <p align="center">
-  <a href="./id.md"><img src="../previews/ui/id.png" alt="Identify-P · 19 outcomes" width="142"></a>
-  <a href="./gv.md"><img src="../previews/ui/gv.png" alt="Govern-P · 32 outcomes" width="143"></a>
-  <a href="./ct.md"><img src="../previews/ui/ct.png" alt="Control-P · 20 outcomes" width="143"></a>
-  <a href="./cm.md"><img src="../previews/ui/cm.png" alt="Communicate-P · 10 outcomes" width="184"></a>
-  <a href="./pr.md"><img src="../previews/ui/pr.png" alt="Protect-P · 22 outcomes" width="145"></a>
+  <a href="./id.md"><img src="../previews/ui/id.png" alt="Identify-P · 19 outcomes" width="132"></a>
+  <a href="./gv.md"><img src="../previews/ui/gv.png" alt="Govern-P · 32 outcomes" width="132"></a>
+  <a href="./ct.md"><img src="../previews/ui/ct.png" alt="Control-P · 20 outcomes" width="132"></a>
+  <a href="./cm.md"><img src="../previews/ui/cm.png" alt="Communicate-P · 10 outcomes" width="166"></a>
+  <a href="./pr.md"><img src="../previews/ui/pr.png" alt="Protect-P · 22 outcomes" width="132"></a>
 </p>
 
 The **Core outcome** comes from [NIST CSWP 40](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf). The questions, implementation guidance and links to other sources are editorial. Use [Sources & Method](../previews/sheets/map-08.png) to interpret scope and match grades. The Excel mapping includes the detailed reasoning and separate legal checks.

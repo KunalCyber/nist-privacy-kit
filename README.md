@@ -51,11 +51,11 @@ Compare [the full location flow](outcomes/ct.md#ctdp-p1) with [the value payroll
 [Browse all 103 outcomes](outcomes/README.md) or choose a Function. Each entry includes the Core wording, suggested steps, evidence to request, a verification test and links to related requirements.
 
 <p align="center">
-  <a href="outcomes/id.md"><img src="previews/ui/id.png" alt="Identify-P · 19 outcomes" width="142"></a>
-  <a href="outcomes/gv.md"><img src="previews/ui/gv.png" alt="Govern-P · 32 outcomes" width="143"></a>
-  <a href="outcomes/ct.md"><img src="previews/ui/ct.png" alt="Control-P · 20 outcomes" width="143"></a>
-  <a href="outcomes/cm.md"><img src="previews/ui/cm.png" alt="Communicate-P · 10 outcomes" width="184"></a>
-  <a href="outcomes/pr.md"><img src="previews/ui/pr.png" alt="Protect-P · 22 outcomes" width="145"></a>
+  <a href="outcomes/id.md"><img src="previews/ui/id.png" alt="Identify-P · 19 outcomes" width="132"></a>
+  <a href="outcomes/gv.md"><img src="previews/ui/gv.png" alt="Govern-P · 32 outcomes" width="132"></a>
+  <a href="outcomes/ct.md"><img src="previews/ui/ct.png" alt="Control-P · 20 outcomes" width="132"></a>
+  <a href="outcomes/cm.md"><img src="previews/ui/cm.png" alt="Communicate-P · 10 outcomes" width="166"></a>
+  <a href="outcomes/pr.md"><img src="previews/ui/pr.png" alt="Protect-P · 22 outcomes" width="132"></a>
 </p>
 
 <details>
